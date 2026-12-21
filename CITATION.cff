@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: Please cite the research preprint using the authors and title below.
+message: Please cite this published research report using the preferred citation below.
 title: Sharp atom counts for moment matching and Gaussian transport
 authors:
 - given-names: Robin
@@ -9,10 +9,10 @@ authors:
 - given-names: Samuel
   family-names: Schmidt
   affiliation: Vaionex Corporation and Cornell University
-version: 1.0.0
-date-released: '2026-12-21'
+version: 1.0.1
+date-released: '2026-12-22'
 repository-code: https://github.com/Kohze/sharp-moment-atom-counts
-url: https://github.com/Kohze/sharp-moment-atom-counts/releases/tag/v1.0.0
+url: https://github.com/Kohze/sharp-moment-atom-counts/releases/tag/v1.0.1
 abstract: We count how many sites from an arbitrary dense set suffice for matching interior moment data under translations, scalar dilations or lower triangular changes of coordinates. Generic lower bounds on countable sets match the construction. A further theorem prescribes covariance in an integer lift.
 keywords:
 - positive cubature
@@ -20,7 +20,7 @@ keywords:
 - optimal transport
 - lattice representations
 preferred-citation:
-  type: unpublished
+  type: report
   title: Sharp atom counts for moment matching and Gaussian transport
   authors:
   - given-names: Robin
@@ -32,5 +32,5 @@ preferred-citation:
     affiliation: Vaionex Corporation and Cornell University
   year: 2026
   month: 12
-  url: https://github.com/Kohze/sharp-moment-atom-counts/releases/download/v1.0.0/Transport-Design.pdf
-  notes: Research preprint, standard LaTeX edition.
+  url: https://github.com/Kohze/sharp-moment-atom-counts/releases/download/v1.0.1/Transport-Design.pdf
+  notes: Research report published by the authors on 22 December 2026. Version 1.0.1.

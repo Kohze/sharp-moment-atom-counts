@@ -11,7 +11,7 @@
 \hypersetup{
     pdftitle={Sharp atom counts for moment matching and Gaussian transport},
     pdfauthor={Robin Gounder and Samuel Schmidt},
-    pdfsubject={Research preprint, 21 December 2026},
+    pdfsubject={Published research report, 22 December 2026},
     pdfkeywords={positive cubature, moment matching, optimal transport, lattice representations}
 }
 \allowdisplaybreaks[2]
@@ -107,7 +107,7 @@
 {\small\textsuperscript{1}Vaionex Corporation}\\[2pt]
 {\small\textsuperscript{2}Cornell University}\\[2pt]
 {\small\textit{Correspondence}\quad\href{mailto:robin@vaionex.com}{robin@vaionex.com}}}
-\date{21 December 2026}
+\date{\small Published research report\quad 22 December 2026}
 \begin{document}
 \maketitle
 
@@ -184,7 +184,7 @@ O & What is the exact limiting risk at fixed trace? & \hyperref[section:74]{74}\
 \section*{Short examples and verification}
 The \hyperref[section:39]{five-site cubic-field example} and the \hyperref[section:40]{three-site formula on the line} illustrate the scalar counts. For an explicit planar calculation start with the \hyperref[section:81]{integer coordinates and rational probabilities} and check the derivative by \hyperref[section:82]{Hermite polynomials}.
 
-The \hyperref[section:77]{discrete proof of the covering step} explains the argument in the formal companion. \hyperref[section:84]{Section 84} specifies which results are checked by Lean. The \hyperref[section:86]{dependency summary} separates results in this paper from those using the transport drafts.
+The \hyperref[section:77]{discrete proof of the covering step} explains the argument in the formal companion. \hyperref[section:84]{Section 84} specifies which results are checked by Lean. The \hyperref[section:86]{dependency summary} separates results in this paper from those using the transport papers.
 
 \section{The moment problem}\label{section:1}
 Let $\cP_r$ be the space of real polynomials on $\R^d$ of total degree at most $r$. Write $B=\Bin$ and let $\Phi(x)\in\R^{B-1}$ list the nonconstant monomials. Coordinates in moment space are taken in this order. A moment functional $M$ has $M(1)=1$. We assume it is interior, meaning
@@ -863,7 +863,7 @@ Here $\kappa_{m+2}(X)$ is the cumulant of order $m+2$. Under the preceding momen
 
 To check the coordinates of the cited result, complete $Q^{1/2}a/\sigma$ by orthonormal columns $G_\perp$. The initial transverse matrix is $Y_0=2\pi G_\perp^\top Q^{1/2}$. Its Gram matrix is exactly $(2\pi)^2\Sc_T(Q)$. The physical row of the covolume-one lattice is a positive multiple of $a^\top Q$ taking a positive value on $a$. By covolume one it agrees with $c\alpha^\top$ on $a$. Their difference is a combination of the rows of $Y_0$. This is precisely the shear which contracts under the forward flow in [1]. Thus (30) includes the phase of the cost with no additional unknown shift.
 
-\para{The inverse input.} We use [1, Theorems A and B] in the following form. Under the moment hypothesis, a continuous almost periodic squared profile at this scale requires the rational span of the differences to be a real multiple of a field. In (32) the function of $\log n$ determines the additive constant, the positive factor $\Delta$ and the lattice in (30) up to a transverse orthogonal transformation. In the normalized version the function determines the normalized additive constant and the lattice. In particular it determines $D$ up to scale. A profile known only up to time translation allows the additional scaling in (31). The inputs just listed are analytic results of the cited research draft.
+\para{The inverse input.} We use [1, Theorems A and B] in the following form. Under the moment hypothesis, a continuous almost periodic squared profile at this scale requires the rational span of the differences to be a real multiple of a field. In (32) the function of $\log n$ determines the additive constant, the positive factor $\Delta$ and the lattice in (30) up to a transverse orthogonal transformation. In the normalized version the function determines the normalized additive constant and the lattice. In particular it determines $D$ up to scale. A profile known only up to time translation allows the additional scaling in (31). The inputs just listed are analytic results of the cited research manuscript.
 
 \section{Realizing the function, phase and amplitude}\label{section:35}
 \pdfbookmark[2]{Theorem H}{result8}
@@ -1824,13 +1824,13 @@ The accompanying Lean 4.34.1 project has 27 proof modules and 106 named results.
 The formal results do not cover the full constructions of Theorems A--O. In particular the triangulation, general regularity, implicit function arguments, integer lifts, transport inputs and Poisson comparisons are mathematical arguments in the paper. To replay the listed proofs run \texttt{python verify.py --cache --replay} in the \texttt{lean} folder. The project includes the pinned dependency manifest and the list of axioms used.
 
 \section*{Acknowledgements and verification}
-OpenAI tools assisted with mathematical development, computation and preparation of the manuscript. The manuscript is a research draft. The arguments and any claims of priority await independent review.
+OpenAI tools assisted with mathematical development, computation and preparation of the manuscript. This is a published research report. The arguments and any claims of priority await independent review.
 
 \noindent An \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/transport-design-2026-12-21}{earlier edition} was archived on 21 December 2026. The \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/transport-papers-2026-12-21}{archived edition} includes the PDF, the \LaTeX{} source and the accompanying files.
 
 \section{References on moments, lattices and transport}\label{section:85}
 {\small
-\par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[1]}R. Gounder and S. Schmidt. \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/download/transport-periods-2026-12-21/Transport-Periods.pdf}{Almost periodic transport costs and number fields}. Companion research draft, public edition of 21 December 2026.
+\par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[1]}R. Gounder and S. Schmidt. \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/download/transport-periods-2026-12-21/Transport-Periods.pdf}{Almost periodic transport costs and number fields}. Companion research manuscript, public edition of 21 December 2026.
 
 \par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[2]}C. Bayer and J. Teichmann. \href{https://arxiv.org/abs/math/0502473}{The proof of Tchakaloff's theorem}. arXiv:math/0502473.
 
@@ -1844,9 +1844,9 @@ OpenAI tools assisted with mathematical development, computation and preparation
 
 \par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[7]}D. Dolgopyat and K. Fernando. \href{https://arxiv.org/abs/2303.10235}{An error term in the Central Limit Theorem for sums of discrete random variables}. arXiv:2303.10235.
 
-\par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[8]}R. Gounder and S. Schmidt. \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/download/transport-audit-2026-12-21/Vector-Cells.pdf}{An exact two-scale formula for finite-support transport costs}. Companion research draft, public edition of 21 December 2026.
+\par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[8]}R. Gounder and S. Schmidt. \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/download/transport-audit-2026-12-21/Vector-Cells.pdf}{An exact two-scale formula for finite-support transport costs}. Companion research manuscript, public edition of 21 December 2026.
 
-\par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[9]}R. Gounder and S. Schmidt. \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/download/transport-extremes-2026-12-21/Transport-Extremes.pdf}{Extreme values and stable laws for finite-support transport costs}. Companion research draft, public edition of 21 December 2026.
+\par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[9]}R. Gounder and S. Schmidt. \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/download/transport-extremes-2026-12-21/Transport-Extremes.pdf}{Extreme values and stable laws for finite-support transport costs}. Companion research manuscript, public edition of 21 December 2026.
 
 \par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[10]}N. V. Ivanov. \href{https://arxiv.org/abs/2012.13104}{Cubes and cubical chains and cochains in combinatorial topology}. arXiv:2012.13104.
 
@@ -1872,6 +1872,6 @@ OpenAI tools assisted with mathematical development, computation and preparation
 \par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[19]}P. Amrhein. \href{https://doi.org/10.1080/01621459.1995.10476614}{Minimax estimation of proportions under random sample size}. Journal of the American Statistical Association, 1995.
 }
 
-\section*{Which results depend on the companion drafts?}
-The moment and lift results A--E, the testing and estimation results F, G, N and O, and the extensions L and M have proofs independent of the transport drafts. For the frequency realization in K, the linear algebra through (43) is direct. The asymptotic claims in Sections 33--49 use the companion drafts as specified there. In particular a generic lower bound for prescribing a labeled covariance is logically distinct from the lower bound for prescribing a scalar function of time. The latter uses the analytic inverse theorem in [1].
+\section*{Which results depend on the companion papers?}
+The moment and lift results A--E, the testing and estimation results F, G, N and O, and the extensions L and M have proofs independent of the transport papers. For the frequency realization in K, the linear algebra through (43) is direct. The asymptotic claims in Sections 33--49 use the companion papers as specified there. In particular a generic lower bound for prescribing a labeled covariance is logically distinct from the lower bound for prescribing a scalar function of time. The latter uses the analytic inverse theorem in [1].
 \end{document}
